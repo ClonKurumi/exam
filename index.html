@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Engineering College — Главная</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-home">
+<nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm" aria-label="Главная навигация">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHrV_LLLaYHCChvW2pm8LQj2NatGoupFMzUA&s" alt="Логотип Engineering College" width="40" height="40" class="me-2">
+      <span>Engineering College</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Главная</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">О колледже</a></li>
+        <li class="nav-item"><a class="nav-link" href="admissions.html">Поступление</a></li>
+        <li class="nav-item"><a class="nav-link" href="student-life.html">Студенческая жизнь</a></li>
+        <li class="nav-item"><a class="nav-link" href="registration.html">Регистрация</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Контакты</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="mt-5 pt-5">
+  <header class="bg-primary text-white py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-7">
+          <h1 class="display-5">Engineering College</h1>
+          <p class="lead">Подготовка инженеров будущего — современные программы, практическая направленность, поддержка стажировок.</p>
+          <a class="btn btn-light btn-lg" href="registration.html">Подать заявку</a>
+        </div>
+        
+      </div>
+    </div>
+  </header>
+
+<section class="py-5 fade-in">
+  <div class="container">
+    <h2>Наши программы</h2>
+    <p>Краткий обзор популярных образовательных направлений.</p>
+    <div class="row g-4">
+      <div class="col-md-4 fade-in">
+        <div class="card h-100">
+          <div class="card-body">
+            <h3 class="h5">Программная Инженерия</h3>
+            <p>Курсы java, Computer scince, AI TOOLS</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 fade-in">
+        <div class="card h-100">
+          <div class="card-body">
+            <h3 class="h5">Кибербезопасность</h3>
+            <p>Проекты со взломами и выстраиванием защиты на основе ОС Linix.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 fade-in">
+        <div class="card h-100">
+          <div class="card-body">
+            <h3 class="h5">IT Менеджмент</h3>
+            <p>Основы экномики и введения дела.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 bg-light fade-in">
+  <div class="container">
+    <h2>Поступление</h2>
+    <p>Простой путь к регистрации: ознакомьтесь с требованиями и подайте заявку.</p>
+    <a class="btn btn-primary" href="admissions.html">Узнать больше</a>
+  </div>
+</section>
+
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2>Поступление</h2>
+      <p>Простой путь к регистрации: ознакомьтесь с требованиями и подайте заявку.</p>
+      <a class="btn btn-primary" href="admissions.html">Узнать больше</a>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-dark text-white py-4 mt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <h5>Engineering College</h5>
+        <p>Адрес: ул. Сухэ-Батора, 23 · Бишкек · Кыргызстан</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <small>© Engineering College — 2025</small>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const faders = document.querySelectorAll('.fade-in');
+  faders.forEach((el, i) => {
+    setTimeout(() => {
+      el.classList.add('show');
+    }, i * 150); // задержка между элементами
+  });
+});
+</script>
+
+</body>
+</html>
